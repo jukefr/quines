@@ -9,6 +9,19 @@ naive approach to this will rapidly find themselves in an infinite recursion loo
 
 these are just the same method of "interpreted quines" written in various languages to make them easier to understand
 
+## method
+
+write the program with `src` set to `?` as a start
+
+then proceed to do a bunch of replaces to make the source code fit inside of a string
+
+it looks something like
+
+```
+:%s/\\/\\\\/g
+:%s/"/\\"/g
+:%s/\n/\\n/g
+```
 
 ## c
 ```bash
